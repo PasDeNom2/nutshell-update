@@ -1,12 +1,14 @@
 # Politique de confidentialité de NutShell
 
-*Dernière mise à jour : 29 octobre 2026*
+*Dernière mise à jour : 22 décembre 2026*
 
 NutShell (« NutShell Remote » sur le Microsoft Store) est un gestionnaire de connexions à distance (SSH, RDP, SFTP, VNC, web). Cette page explique quelles données l'application traite et pourquoi.
 
 ## Sans compte
 
 Utilisé sans compte, NutShell ne transmet aucune donnée personnelle à son éditeur. Vos sessions, identifiants, clés et réglages restent sur votre PC, dans `%APPDATA%\NutShell`, chiffrés par votre mot de passe maître ou par Windows.
+
+La supervision du parc garde 30 jours d'historique pour chaque serveur suivi (mesures, disques, redémarrages, mises à jour installées). Cet historique est chiffré par Windows, reste sur votre PC et n'est jamais envoyé (à partir de la version 0.0.21).
 
 ## Avec un compte NutShell (facultatif)
 
